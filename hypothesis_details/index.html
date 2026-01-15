@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="icon" href="memo.png" type="image/x-icon">
+
+    <title>Hypothesis Annotation Details</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="content.css">
+</head>
+<body>
+	<div class="card">
+		<h1>Hypothesis Annotation Details</h1>
+		<h2 id="annotations-title"></h2>
+
+		<form id="annotations-form">
+			<input id="csv-file" type="file" accept=".csv"/>
+			<button type="submit" value="Submit">Submit</button>
+		</form>
+
+		<h2>Annotation Counts</h2>
+		<table id="annotation-counts-table"></table>
+		<br>
+		<h2>Annotations</h2>
+		<table id="annotations-table"></table>
+	</div>
+</body>
+
+<script src="script.js"></script>
+
+</html>

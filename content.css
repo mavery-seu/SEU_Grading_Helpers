@@ -1,0 +1,22 @@
+body {
+	text-align: center;
+	overflow: scroll;
+	font-size: 16px;
+	font-family: Helvetica, monospace;
+	background-color: #002566;
+}
+
+div {
+	font-size: 20px;
+	padding: 10px;
+}
+
+.card {
+	margin: auto;
+	margin-top: 40px;
+	background-color: white;
+	padding: 40px;
+	border: #b89338 solid 10px;
+	border-radius: 15px;
+	width: fit-content;
+}

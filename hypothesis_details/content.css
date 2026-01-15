@@ -1,0 +1,66 @@
+body {
+	text-align: center;
+	overflow: scroll;
+	font-size: 16px;
+	font-family: Helvetica, monospace;
+	background-color: #002566;
+}
+
+table {
+	margin-left: auto;
+	margin-right: auto;
+	border-spacing: 10px;
+	width: 800px;
+}
+
+.name-count {
+	text-align: right;
+}
+
+.name-annotation {
+	padding: 0;
+	margin: 0 0 10px 50px;
+}
+
+.page {
+	padding: 0;
+	margin: 0;
+	font-weight: bold;
+}
+
+.comment {
+	padding: 0;
+	margin: 10px 0 0 0;
+}
+
+td {
+	text-align: left;
+	height: auto;
+	padding: 0 10px 0 10px;
+	vertical-align: middle;
+	border-bottom: 2px solid #002566;
+}
+
+img {
+	height: 150px;
+	width: auto;
+	margin: 15px;
+	border-radius: 20px;
+	border: 2px solid black;
+}
+
+.number {
+	border: none;
+	vertical-align: top;
+	width: 80px;
+}
+
+.card {
+	margin: auto;
+	margin-top: 40px;
+	background-color: white;
+	padding: 40px;
+	border: #b89338 solid 10px;
+	border-radius: 15px;
+	width: fit-content;
+}
